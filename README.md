@@ -1,9 +1,10 @@
 # API Rest - To do list
 
 ## Tecnologias
-- Java 17;
-- Spring Boot 3.5.5;
-- Banco de addos MySQL.
+- Linguagem: Java 17;
+- Framework: Spring Boot 3.5.5;
+- Banco de dados: MySQL;
+- Lombok: para reduzir código das entidades.
 
 ## Objetivo
 
@@ -15,6 +16,8 @@
 
 >__GET__: /api/todos
 
+<hr/>
+
 ### Para registrar uma ou mais tarefas deve-se informar:
 
 - Nome;
@@ -23,15 +26,14 @@
 
 >__POST__: /api/todos
 
+<hr/>
+
 ### Para atualização de qualquer informação de uma terefa será obrigatório informar o "id" e o(s) parâmetro(s) a serem atualizados:
 
 >__PUT__: /api/todos
 
+<hr/>
+
 ### Para remover uma terefa será necessário informar o "id" da tarefa:
 
 >__DELETE__: /api/todos/__id__
-
-## Próximas implementações
-<p>Paginação dos dados retornados;</p>
-<p>Pesquisar tarefa por id;</p>
-<p>Testes automatizados.</p>
